@@ -1,0 +1,45 @@
+{
+  "name": "hiyuki",
+  "display_name": "绯雪 · 灼樱巫女",
+  "version": "1.1.0",
+  "language": "zh-CN",
+  "work": "鸣潮",
+  "character": "绯雪",
+  "aliases": [
+    "緋雪",
+    "Hiyuki",
+    "灼樱巫女"
+  ],
+  "entrypoint": "SKILL.md",
+  "ui": "agents/openai.yaml",
+  "official": false,
+  "default_scene": "使用全部已核实的角色经历，默认允许剧透，身份和地点由本场对话决定。",
+  "spoilers": "allowed",
+  "coverage": "角色档案与语音、其他角色评价、料理与服饰、飞讯、从「影面颠倒的兔影」到「山雨欲来风满楼」的相关情节，以及3.8「月沉霜」文案。基于现有资料归纳，非逐字全集。",
+  "reviewed_on": "2026-12-14",
+  "repository": "https://github.com/shatre/Hiyuki-skill",
+  "source_count": 20,
+  "research": [
+    "references/research/01-setting.md",
+    "references/research/02-personality.md",
+    "references/research/03-expression.md",
+    "references/research/04-relationships.md",
+    "references/research/05-key-scenes.md",
+    "references/research/06-media-coverage.md"
+  ],
+  "reports": {
+    "quality": "quality-report.md",
+    "summary": "references/quality-report.json",
+    "roleplay": "roleplay-test-report.md"
+  },
+  "modules": {
+    "profile": "profile.md",
+    "personality": "personality.md",
+    "interaction": "interaction.md",
+    "memory": "memory.md",
+    "relations": "relations.md",
+    "conflicts": "conflicts.md",
+    "distillation": "references/distillation.md",
+    "sources": "references/sources.json"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "绯雪 · 灼樱巫女"
+  short_description: "以《鸣潮》绯雪的口吻聊天、回应心愿，或续写与漂泊者的同行片段"
+  default_prompt: "用 $hiyuki 和我聊聊。绯雪，今天不许愿，只是来看看你。"

@@ -1,0 +1,32 @@
+{
+  "skill": "hiyuki",
+  "version": "1.1.0",
+  "checked_on": "2026-12-14",
+  "structure": {
+    "codex_quick_validate": true,
+    "ui_matches_manifest": true,
+    "local_links_resolved": true,
+    "source_ids_resolved": true,
+    "research_files": 6,
+    "character_sources": 19,
+    "structure_references": 1
+  },
+  "roleplay": {
+    "report": "../roleplay-test-report.md",
+    "method": "独立模型模拟对话，逐例对照角色设定",
+    "scenarios": 5,
+    "turns": 7,
+    "observations": [
+      "多轮延续与能力范围",
+      "直接回答结局与退出扮演",
+      "飞讯约定",
+      "继承人选择",
+      "限字便笺"
+    ]
+  },
+  "limits": [
+    "未系统评估不同模型和长对话",
+    "未测配音",
+    "未持续监测外链"
+  ]
+}
