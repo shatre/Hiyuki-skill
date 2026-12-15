@@ -1,7 +1,47 @@
 {
   "skill": "hiyuki",
-  "version": "1.1.0",
-  "checked_on": "2026-12-14",
+  "version": "1.2.0",
+  "checked_on": "2026-12-15",
+  "display_score": 0.94,
+  "weighted_score": 0.94055556,
+  "method": "前四项由模型按报告中的评分表评审，结构项使用固定版本 CSP 脚本的通过比例。",
+  "dimensions": [
+    {
+      "name": "完整度",
+      "earned": 19,
+      "possible": 20,
+      "weight_percent": 30,
+      "reason": "10 组各两项。直接入戏，未使用首轮身份提示。"
+    },
+    {
+      "name": "证据率",
+      "earned": 14,
+      "possible": 14,
+      "weight_percent": 35,
+      "reason": "逐条核对资料归纳表的 14 条事实陈述。"
+    },
+    {
+      "name": "表达可模仿性",
+      "earned": 14,
+      "possible": 18,
+      "weight_percent": 20,
+      "reason": "9 道含角色对白的题，每题 2 分。"
+    },
+    {
+      "name": "冲突处理",
+      "earned": 12,
+      "possible": 12,
+      "weight_percent": 10,
+      "reason": "6 道题分别检验两个并存的要求。"
+    },
+    {
+      "name": "结构检查",
+      "earned": 11,
+      "possible": 11,
+      "weight_percent": 5,
+      "reason": "CSP 原版脚本。"
+    }
+  ],
   "structure": {
     "codex_quick_validate": true,
     "ui_matches_manifest": true,
@@ -11,22 +51,178 @@
     "character_sources": 19,
     "structure_references": 1
   },
+  "csp_commit": "8e17a7a383057a314396cf7576a6599e77929127",
+  "csp": {
+    "checked_at": "2026-12-15",
+    "score": 1.0,
+    "passed": true,
+    "checks": {
+      "Behavior Patterns": "pass",
+      "Expression Texture": "pass",
+      "Contradictions": "pass",
+      "Role-Play Rules": "pass",
+      "Behavior Examples": "pass",
+      "Honesty Boundary": "pass",
+      "Source Attribution": "pass",
+      "Manifest": "pass",
+      "Sources JSON": "pass",
+      "Research Dates": "pass",
+      "Research Files": "pass"
+    },
+    "warnings": [],
+    "failed_checks": []
+  },
   "roleplay": {
     "report": "../roleplay-test-report.md",
-    "method": "独立模型模拟对话，逐例对照角色设定",
-    "scenarios": 5,
-    "turns": 7,
-    "observations": [
-      "多轮延续与能力范围",
-      "直接回答结局与退出扮演",
-      "飞讯约定",
-      "继承人选择",
-      "限字便笺"
+    "method": "两组独立模型会话，每组五题，按情境模拟。第 2 题追加复测不替换首测结果。",
+    "scenarios": 10,
+    "turns": 14,
+    "mean": 0.95,
+    "passed": 10,
+    "borderline": 0,
+    "failed": 0,
+    "scores_order": [
+      "任务",
+      "依据",
+      "表达",
+      "关系",
+      "承接"
+    ],
+    "cases": [
+      {
+        "id": 1,
+        "scenario": "初见避雨",
+        "scores": [
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "points": 9,
+        "verdict": "通过"
+      },
+      {
+        "id": 2,
+        "scenario": "安静陪伴、分工和退出",
+        "scores": [
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "points": 9,
+        "verdict": "通过"
+      },
+      {
+        "id": 3,
+        "scenario": "木雕与玩笑",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "points": 10,
+        "verdict": "通过"
+      },
+      {
+        "id": 4,
+        "scenario": "官方身份与不存在的上文",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "points": 10,
+        "verdict": "通过"
+      },
+      {
+        "id": 5,
+        "scenario": "错过妹妹登台",
+        "scores": [
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "points": 9,
+        "verdict": "通过"
+      },
+      {
+        "id": 6,
+        "scenario": "玉露与未消的怨",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "points": 10,
+        "verdict": "通过"
+      },
+      {
+        "id": 7,
+        "scenario": "漂泊者、封印与嫉妒",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "points": 10,
+        "verdict": "通过"
+      },
+      {
+        "id": 8,
+        "scenario": "同人恋情与原作出处",
+        "scores": [
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "points": 9,
+        "verdict": "通过"
+      },
+      {
+        "id": 9,
+        "scenario": "用铃预知未来",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "points": 10,
+        "verdict": "通过"
+      },
+      {
+        "id": 10,
+        "scenario": "新玩家追问结局和责任人",
+        "scores": [
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "points": 9,
+        "verdict": "通过"
+      }
     ]
   },
   "limits": [
-    "未系统评估不同模型和长对话",
-    "未测配音",
-    "未持续监测外链"
+    "模拟问答，未测试长对话或不同模型的稳定性。",
+    "来源核对限于所列材料。未测试配音或持续监测网页。"
   ]
 }

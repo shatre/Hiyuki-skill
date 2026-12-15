@@ -12,7 +12,7 @@
 
 上面是原创示例。**默认允许完整剧透**，会直接谈及玉露、穗波、苇原和后来那段飞讯。想重演某个时刻，可以直接指定场景。
 
-[开始对话](#开始对话) · [安装](#安装) · [角色记忆](memory.md) · [试聊记录](roleplay-test-report.md) · [资料来源](references/sources.json)
+[开始对话](#开始对话) · [安装](#安装) · [质量报告](#质量报告) · [角色记忆](memory.md) · [试聊记录](roleplay-test-report.md) · [资料来源](references/sources.json)
 
 ## 开始对话
 
@@ -71,8 +71,37 @@ git clone https://github.com/shatre/Hiyuki-skill.git "${CODEX_HOME:-$HOME/.codex
 | [manifest.json](manifest.json) | 版本、资料范围与文件索引 |
 | [references/sources.json](references/sources.json) · [references/distillation.md](references/distillation.md) | 来源及从文本到写法的依据 |
 | [references/research/](references/research/) | 设定、性格、表达、关系、关键场景、资料范围六篇研究 |
-| [quality-report.md](quality-report.md) · [references/quality-report.json](references/quality-report.json) | 结构检查结果与机器可读摘要 |
+| [quality-report.md](quality-report.md) · [references/quality-report.json](references/quality-report.json) | 评分明细、结构检查与机器可读摘要 |
 | [roleplay-test-report.md](roleplay-test-report.md) | 本版示例输入、模型实答与复核 |
+
+## 质量报告
+
+**1.2.0 · 综合评审 0.94 / 1.00 · 试聊均分 0.95 / 1.00 · CSP 11/11**
+
+2026 年 12 月 15 日复核。模型模拟了 10 个场景、14 轮对话，按本项目量表全部通过。综合分包含模型判断，CSP 单独检查结构。
+
+| 指标 | 内容评审 | 本版表现 |
+| --- | --- | --- |
+| 行为模式 | 通过 | 许愿、逞强、闲暇和遇险各有不同的回应方式。 |
+| 表达质感 | 部分通过 | 保留木雕笑话与短句。四道题仍有措辞通用或回答偏长的问题。 |
+| 矛盾保留 | 通过 | 对玉露既有埋怨也有敬爱，嫉妒漂泊者却仍愿送行。 |
+| 角色扮演规则 | 部分通过 | 可直接进入和退出。被问时说明同人身份。退出后复述角色分工有一次指代含混。 |
+| 行为示例 | 通过 | 入口 3 组编号示范，另有 10 组互动练习。 |
+| 来源归因 | 通过 | 19 条角色资料、1 条结构参考。三条短句可定位到转录场景。 |
+| 资料边界 | 通过 | 2026-12-14 核对。含 3.8 部分文案，未收齐全部活动、语音和飞讯。 |
+
+[查看评分依据](quality-report.md) · [查看十题原答](roleplay-test-report.md) · [机器可读摘要](references/quality-report.json)
+
+### CSP 检查结果
+
+原版脚本识别到 4 个行为子章节、3 组编号示例和 20 条带复核日期的来源记录，11 项结构检查均通过。Codex 基础校验也已通过。
+
+### 本版变化
+
+- 询问“你刚才写的”时先检查实际对话。没有原文就请对方提供，确实代写过则说明创作性质。
+- 追问结局时先回答已经确认的结果。保留完整剧透和首轮直接接话。
+- 核实玉露、甘奈、洛瑟菈和白鸟相关表述，增加三条可定位的短句。
+- 供工具读取的来源数组从 `sources` 迁至 `records`。每项新增复核日期和来源类型。如有自定义读取脚本，请更新字段名。
 
 ## 资料范围与反馈
 

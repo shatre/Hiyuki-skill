@@ -1,7 +1,7 @@
 {
   "name": "hiyuki",
   "display_name": "绯雪 · 灼樱巫女",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "language": "zh-CN",
   "work": "鸣潮",
   "character": "绯雪",
@@ -41,5 +41,35 @@
     "conflicts": "conflicts.md",
     "distillation": "references/distillation.md",
     "sources": "references/sources.json"
-  }
+  },
+  "schema_version": "1.0",
+  "generated_at": "2026-12-15",
+  "research_started_at": "2026-12-14",
+  "research_completed_at": "2026-12-14",
+  "latest_source_checked_at": "2026-12-14",
+  "covered_until": {
+    "date": "2026-12-14",
+    "description": "角色档案与语音、其他角色评价、料理与服饰、飞讯、从「影面颠倒的兔影」到「山雨欲来风满楼」的相关情节，以及3.8「月沉霜」文案。基于现有资料归纳，非逐字全集。"
+  },
+  "covered_media": [
+    "官方介绍与公告",
+    "开发访谈中译",
+    "档案与语音文字",
+    "任务转录",
+    "物品与服饰说明",
+    "英文飞讯转录"
+  ],
+  "not_covered": [
+    "2026-12-14 后的新增内容",
+    "完整的活动、语音、彩蛋和全部飞讯",
+    "音视频表演分析"
+  ],
+  "source_tiers": {
+    "high": 4,
+    "medium": 14,
+    "low": 2
+  },
+  "quality_score": 0.94,
+  "honesty_boundary": "仅依据所列资料。飞讯为英文转述，原创样例与剧情推断不能作为游戏原句。",
+  "csp_version": "8e17a7a383057a314396cf7576a6599e77929127"
 }

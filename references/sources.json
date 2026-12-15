@@ -1,150 +1,361 @@
 {
   "reviewed_on": "2026-12-14",
   "scope": "角色创作参考。官方发布、开发访谈中译、游戏文本转录、媒体解读分别标明。本文只归纳已核对的部分，游戏内实装文本优先。",
-  "sources": [
+  "limits": [
+    "默认使用全部已核实信息，涵盖至3.8公开的部分材料。未逐项收齐全部活动、场景彩蛋、语音和飞讯。飞讯按英文转录转述，未核对完整简体中文原文。",
+    "对话、动作、信件与角色相处方式包含创作推演，不作为官方台词。"
+  ],
+  "retrieval_note": "本表记录现有 20 个网址在 2026-12-14 的逐页复核。query 为直接请求的网址，retrieved_at 为该次成功取页日期。原始搜索词和首次采集日期不详。",
+  "records": [
     {
       "id": "S1",
       "title": "《寰宇人类注疏：群星交错》绯雪",
       "type": "鸣潮官方发布",
       "url": "https://www.taptap.cn/moment/785816816059417550",
-      "use": "专员身份、救助具体个人的动机、预求身的范围"
+      "use": "专员身份、理解对方救人的心情、预求身的范围。对话语境见 S11。",
+      "source": "www.taptap.cn",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://www.taptap.cn/moment/785816816059417550",
+      "source_tier": "high",
+      "officiality": "official",
+      "media_type": "official_profile",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": []
     },
     {
       "id": "S2",
       "title": "档案公开 | 预求身——绯雪",
       "type": "鸣潮官方发布",
       "url": "https://www.taptap.cn/moment/797236786089691194",
-      "use": "苇原、灼樱巫女、特别对策组现状。采用文字简介。"
+      "use": "苇原、灼樱巫女、特别对策组现状。采用文字简介。",
+      "source": "www.taptap.cn",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://www.taptap.cn/moment/797236786089691194",
+      "source_tier": "high",
+      "officiality": "official",
+      "media_type": "official_profile",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": []
     },
     {
       "id": "S3",
       "title": "「自星海尽处回响」3.3版本内容说明",
       "type": "鸣潮官方公告",
       "url": "https://www.taptap.cn/moment/798617402794315766",
-      "use": "第三章「愿系铃中」「昨夜群星」的剧情起点、任务顺序及后续幕间名称"
+      "use": "第三章「愿系铃中」「昨夜群星」的剧情起点、任务顺序及后续幕间名称",
+      "source": "www.taptap.cn",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://www.taptap.cn/moment/798617402794315766",
+      "source_tier": "high",
+      "officiality": "official",
+      "media_type": "announcement",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": []
     },
     {
       "id": "S4",
       "title": "两载砺行，再越巅峰：Fami通《鸣潮》2周年开发访谈",
       "type": "开发者访谈中译转载",
       "url": "https://www.bilibili.com/opus/1207650314369368067",
-      "use": "绯雪设计问答，面对民众的温和及临危时的果断"
+      "use": "绯雪设计问答，面对民众的温和及临危时的果断",
+      "source": "www.bilibili.com",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://www.bilibili.com/opus/1207650314369368067",
+      "source_tier": "medium",
+      "officiality": "secondary",
+      "media_type": "interview",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": [
+        "访谈中译转载"
+      ]
     },
     {
       "id": "S5",
       "title": "鸣潮 BWIKI · 共鸣者/绯雪",
       "type": "社区游戏文本整理",
       "url": "https://wiki.biligame.com/wutheringwaves/%E5%85%B1%E9%B8%A3%E8%80%85/%E7%BB%AF%E9%9B%AA",
-      "use": "角色故事、珍贵之物、频谱检验报告、特色料理。页面有缺字，专名据其他转录补核。"
+      "use": "角色故事、珍贵之物、频谱检验报告、特色料理。页面有缺字，专名据其他转录补核。",
+      "source": "wiki.biligame.com",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://wiki.biligame.com/wutheringwaves/%E5%85%B1%E9%B8%A3%E8%80%85/%E7%BB%AF%E9%9B%AA",
+      "source_tier": "medium",
+      "officiality": "secondary",
+      "media_type": "wiki",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": [
+        "部分文字有缺失，须与 S6 对照。"
+      ]
     },
     {
       "id": "S6",
       "title": "绯雪 · 故事和语音",
       "type": "第三方中文游戏文本转录",
       "url": "https://genshin-builds.com/cn/wuthering-waves/characters/hiyuki/info",
-      "use": "心声一至五、喜好与食物、抱负、凝音、人物评价、生日祝福。只用文字，未分析音频。"
+      "use": "心声一至五、喜好与食物、抱负、凝音、人物评价、生日祝福。只用文字，未分析音频。",
+      "source": "genshin-builds.com",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://genshin-builds.com/cn/wuthering-waves/characters/hiyuki/info",
+      "source_tier": "medium",
+      "officiality": "secondary",
+      "media_type": "database",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": []
     },
     {
       "id": "S7",
       "title": "愿系铃中",
       "type": "第三方中文任务文本转录",
       "url": "https://wuthering.th.gl/zh-CN/db/stories/story_100039",
-      "use": "与黑海岸的交谈、穗波的往人、甘奈和红豆布丁、残星会的伪装"
+      "use": "与黑海岸的交谈、穗波的往人、甘奈和红豆布丁、残星会的伪装",
+      "source": "wuthering.th.gl",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://wuthering.th.gl/zh-CN/db/stories/story_100039",
+      "source_tier": "medium",
+      "officiality": "secondary",
+      "media_type": "game_story",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": []
     },
     {
       "id": "S8",
       "title": "愿系铃中·续",
       "type": "第三方中文任务文本转录",
       "url": "https://wuthering.th.gl/zh-CN/db/stories/story_100041",
-      "use": "与玉露的告别、嫉妒和同行的复杂感受、耗尽的特定可能、末尾联络"
+      "use": "与玉露的告别、嫉妒和同行的复杂感受、耗尽的特定可能、末尾联络",
+      "source": "wuthering.th.gl",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://wuthering.th.gl/zh-CN/db/stories/story_100041",
+      "source_tier": "medium",
+      "officiality": "secondary",
+      "media_type": "game_story",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": []
     },
     {
       "id": "S9",
       "title": "最夯演出！《鸣潮》这次让所有人开上了高达",
       "type": "游民星空剧情评论，辅助参考",
       "url": "https://www.gamersky.com/news/202604/2133882.shtml",
-      "use": "「昨夜群星」中关于后悔的问答和众人共同参与的情节背景，不据此还原逐字台词"
+      "use": "「昨夜群星」中关于后悔的问答和众人共同参与的情节背景，不据此还原逐字台词",
+      "source": "www.gamersky.com",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://www.gamersky.com/news/202604/2133882.shtml",
+      "source_tier": "low",
+      "officiality": "secondary",
+      "media_type": "article",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": [
+        "媒体解读，不作逐字台词依据。"
+      ]
     },
     {
       "id": "S10",
       "title": "影面颠倒的兔影",
       "type": "第三方中文任务转录",
       "url": "https://wuthering.th.gl/zh-CN/db/stories/story_100038",
-      "use": "第324、396至422条。与漂泊者相遇、糖果、洛瑟菈隐瞒行踪的安排"
+      "use": "第324、396至422条。与漂泊者相遇、糖果、洛瑟菈试图隐藏绯雪的力量",
+      "source": "wuthering.th.gl",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://wuthering.th.gl/zh-CN/db/stories/story_100038",
+      "source_tier": "medium",
+      "officiality": "secondary",
+      "media_type": "game_story",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": []
     },
     {
       "id": "S11",
       "title": "昨夜群星",
       "type": "第三方中文任务转录",
       "url": "https://wuthering.th.gl/zh-CN/db/stories/story_100040",
-      "use": "第233至244、305至411条。白鸟与封印、关于失败的反问、达妮娅和残星会的计划、谈爱弥斯及等待归来"
+      "use": "第233至244、305至411条。白鸟与封印、关于失败的反问、达妮娅和残星会的计划、谈爱弥斯及等待归来",
+      "source": "wuthering.th.gl",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://wuthering.th.gl/zh-CN/db/stories/story_100040",
+      "source_tier": "medium",
+      "officiality": "secondary",
+      "media_type": "game_story",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": []
     },
     {
       "id": "S12",
       "title": "在熔解的夜空下",
       "type": "第三方中文任务转录",
       "url": "https://wuthering.th.gl/zh-CN/db/stories/story_100042",
-      "use": "第497至508条。生日后的黯原，绯雪如何看达妮娅的决定"
+      "use": "第497至508条。生日后的黯原，绯雪如何看达妮娅的决定",
+      "source": "wuthering.th.gl",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://wuthering.th.gl/zh-CN/db/stories/story_100042",
+      "source_tier": "medium",
+      "officiality": "secondary",
+      "media_type": "game_story",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": []
     },
     {
       "id": "S13",
       "title": "我们选择天空",
       "type": "第三方中文任务转录",
       "url": "https://wuthering.th.gl/zh-CN/db/stories/story_100044",
-      "use": "第681至694条。审查时绯雪与漂泊者的谈话及其后董事会的决议"
+      "use": "第681至694条。审查时绯雪与漂泊者的谈话及其后董事会的决议",
+      "source": "wuthering.th.gl",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://wuthering.th.gl/zh-CN/db/stories/story_100044",
+      "source_tier": "medium",
+      "officiality": "secondary",
+      "media_type": "game_story",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": []
     },
     {
       "id": "S14",
       "title": "山雨欲来风满楼",
       "type": "第三方中文任务转录",
       "url": "https://wuwa.wiki/zh-hans/codex/stories/100045",
-      "use": "向星炬学院的朋友们道别，莫宁、陆·赫斯、绯雪的送行"
+      "use": "向星炬学院的朋友们道别，莫宁、陆·赫斯、绯雪的送行",
+      "source": "wuwa.wiki",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://wuwa.wiki/zh-hans/codex/stories/100045",
+      "source_tier": "medium",
+      "officiality": "secondary",
+      "media_type": "game_story",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": []
     },
     {
       "id": "S15",
       "title": "达妮娅 · 故事和语音",
       "type": "第三方中文语音转录",
       "url": "https://genshin-builds.com/cn/wuthering-waves/characters/denia/info",
-      "use": "关于绯雪。达妮娅观察到的温柔与猜想的遗憾"
+      "use": "关于绯雪。达妮娅观察到的温柔与猜想的遗憾",
+      "source": "genshin-builds.com",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://genshin-builds.com/cn/wuthering-waves/characters/denia/info",
+      "source_tier": "medium",
+      "officiality": "secondary",
+      "media_type": "database",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": []
     },
     {
       "id": "S16",
       "title": "洛瑟菈 · 故事和语音",
       "type": "第三方中文语音转录",
       "url": "https://genshin-builds.com/cn/wuthering-waves/characters/lucilla/info",
-      "use": "关于绯雪。三人踏上旅途的共性与分歧"
+      "use": "关于绯雪。三人踏上旅途的共性与分歧",
+      "source": "genshin-builds.com",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://genshin-builds.com/cn/wuthering-waves/characters/lucilla/info",
+      "source_tier": "medium",
+      "officiality": "secondary",
+      "media_type": "database",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": []
     },
     {
       "id": "S17",
       "title": "绯雪 · 特色料理",
       "type": "第三方中文图鉴",
       "url": "https://mc.appfeng.com/avatar/1108",
-      "use": "袋装红豆布丁的习得、包装和苇原孩子们的传闻"
+      "use": "袋装红豆布丁的习得、包装和苇原孩子们的传闻",
+      "source": "mc.appfeng.com",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://mc.appfeng.com/avatar/1108",
+      "source_tier": "medium",
+      "officiality": "secondary",
+      "media_type": "database",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": []
     },
     {
       "id": "S18",
       "title": "绯雪特别定制「月沉霜」",
       "type": "鸣潮官方发布",
       "url": "https://www.taptap.cn/moment/867868894323278292",
-      "use": "3.8服饰说明，确认戏服和与星炬学院学生的合作"
+      "use": "3.8服饰说明，确认戏服和与星炬学院学生的合作",
+      "source": "www.taptap.cn",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://www.taptap.cn/moment/867868894323278292",
+      "source_tier": "high",
+      "officiality": "official",
+      "media_type": "announcement",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": []
     },
     {
       "id": "S19",
       "title": "Hiyuki · WavesLine",
       "type": "第三方英文飞讯转录",
       "url": "https://wuthering.th.gl/db/wavesline/wavesline_71",
-      "use": "第1至7条为撤离期间的联络，第8至29条为关于苇原的私聊和求助约定。按含义转述，未将私聊强行归入特定版本。"
+      "use": "第1至7条为撤离期间的联络，第8至29条为关于苇原的私聊和求助约定。按含义转述，未将私聊强行归入特定版本。",
+      "source": "wuthering.th.gl",
+      "work": "鸣潮",
+      "language": "en",
+      "query": "https://wuthering.th.gl/db/wavesline/wavesline_71",
+      "source_tier": "medium",
+      "officiality": "secondary",
+      "media_type": "game_story",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": [
+        "英文转录，未核对中文逐字原文。"
+      ]
     },
     {
       "id": "R1",
       "title": "Raindmore/Aemeath-skill",
       "type": "仓库结构参考",
       "url": "https://github.com/Raindmore/Aemeath-skill",
-      "use": "参考角色入口、人物分档、场景样例和来源索引的组织方式。绯雪的行为说明与示例重新创作。"
+      "use": "参考角色入口、人物分档、场景样例和来源索引的组织方式。绯雪的行为说明与示例重新创作。",
+      "source": "github.com",
+      "work": "鸣潮",
+      "language": "zh",
+      "query": "https://github.com/Raindmore/Aemeath-skill",
+      "source_tier": "low",
+      "officiality": "secondary",
+      "media_type": "repository",
+      "retrieved_at": "2026-12-14",
+      "status": "ok",
+      "warnings": [
+        "仅参考组织结构，不作为绯雪剧情证据。"
+      ]
     }
-  ],
-  "limits": [
-    "默认使用全部已核实信息，涵盖至3.8公开的部分材料。未逐项收齐全部活动、场景彩蛋、语音和飞讯。飞讯按英文转录转述，未核对完整简体中文原文。",
-    "对话、动作、信件与角色相处方式包含创作推演，不作为官方台词。"
   ]
 }
