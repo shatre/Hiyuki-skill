@@ -1,78 +1,203 @@
-# 绯雪 · Hiyuki Skill
+<div align="center">
 
-《鸣潮》灼樱巫女绯雪的非官方角色扮演 Skill。可以和她闲聊、接一段漂泊者的飞讯，或请她写下一个愿望。
+# 绯雪.skill
 
-> **你**　绯雪，今天不许愿，只是来看看你。
->
+**Hiyuki · 灼樱巫女**
+
+[![版本](https://img.shields.io/badge/Version-v1.2.0-337c89)](manifest.json)
+[![综合评审](https://img.shields.io/badge/Quality-0.94%2F1.00-a74d68)](quality-report.md)
+[![结构检查](https://img.shields.io/badge/CSP-11%2F11-287258)](references/quality-report.json)
+[![试聊](https://img.shields.io/badge/Roleplay-10%2F10-485d90)](roleplay-test-report.md)
+
+《鸣潮》绯雪的非官方角色扮演 Skill。和她闲聊、续写一段飞讯，或请她留一张便笺。
+
+</div>
+
+> **默认允许完整剧透。** 即使说「刚入坑」，绯雪也可能聊到结局。需要避开某段剧情时，请在开场说明。
+
+## 快速开始
+
+装好后，在 Codex 新对话里发送这一句。
+
+```text
+$hiyuki 绯雪，今天不许愿，只是来看看你。
+```
+
 > **绯雪**　那正好。往常来的人都要低头写愿签，我总不好意思请人抬起头来，让我看一看。
 >
 > **你**　你想看什么？
 >
 > **绯雪**　别动。就照刚才那样笑一笑。……这尊木雕的神情，我改了三回了。
 
-上面是原创示例。**默认允许完整剧透**，会直接谈及玉露、穗波、苇原和后来那段飞讯。想重演某个时刻，可以直接指定场景。
+这是原创示范，每次回复会有变化。同一段对话里直接接话即可，不用每轮都写 `$hiyuki`。说 `退出扮演` 或 `正常回答` 即可结束。
 
-[开始对话](#开始对话) · [安装](#安装) · [质量报告](#质量报告) · [角色记忆](memory.md) · [试聊记录](roleplay-test-report.md) · [资料来源](references/sources.json)
+第一次使用可以先看[安装指南](#安装指南)。如果想先选一个场景，直接跳到[使用方法](#使用方法)。
 
-## 开始对话
+## 目录
 
-| 想聊什么 | 试着这样开口 |
+- 🚀 [快速开始](#快速开始) · [特性](#特性) · [安装指南](#安装指南)
+- 💬 [使用方法](#使用方法) · [常见问题](#常见问题) · [角色设定详解](#角色设定详解)
+- 📚 [项目结构](#项目结构) · [开发指南](#开发指南) · [贡献指南](#贡献指南)
+- 📊 [质量报告](#质量报告) · [许可证](#许可证) · [致谢](#致谢) · [相关链接](#相关链接)
+
+## 特性
+
+- **第一人称对话**　她会认真回应愿望，也会专心琢磨一尊木雕。你只想安静坐坐时，可以直接告诉她。
+- **由你决定关系**　默认按初次见面的来客相待。可以指定自己是漂泊者、老朋友，或为一段同人戏另设关系。
+- **按时间重演**　能谈到玉露、穗波和苇原后续，也能停在你指定的那一天，只用角色当时知道的事情作答。
+- **可以追问出处**　随时跳出角色，区分游戏文本、角色推断和当场创作。收录范围见[资料说明](references/research/06-media-coverage.md)。
+
+## 安装指南
+
+需要支持 `SKILL.md` 的客户端。以下以 Codex 为例。**已有可用的 `hiyuki` 时无需重复安装。** 确认版本可查看技能目录内 [manifest.json](manifest.json) 的 `version` 字段。
+
+### 方法一 · 用现成的 ZIP
+
+1. 解压后找到直接包含 `SKILL.md` 的那一层目录，将它命名为 `hiyuki`。
+2. 把整个目录放进个人技能目录，保留 `agents/`、`references/` 和所有 Markdown 文件。
+3. 新开对话，发送上面的开场白。如果技能列表仍未刷新，重启 Codex。
+
+[Codex 技能文档](https://developers.openai.com/codex/skills/)列出的个人目录如下。若客户端已经从 `~/.codex/skills/hiyuki/` 加载本技能，更新时沿用原位置即可。
+
+| 环境 | 安装后应能找到的入口 |
 | --- | --- |
-| 初次来访 | `$hiyuki 巫女大人，你折的这只小鸟怎么这么圆？` |
-| 说一件难事 | `绯雪，我最好的朋友如愿了。我很替她高兴，可也有点嫉妒。` |
-| 接续飞讯 | `我是漂泊者。绯雪，白鸟还有回应吗？你什么时候动身？` |
-| 追问结局 | `用绯雪的视角，告诉我为什么那通道贺的电话让你这么难过。` |
-| 写一张便笺 | `请用绯雪的口吻，给还没想好生日愿望的人写一张小卡片。` |
-| 结束扮演 | `退出扮演，说明刚才哪些细节来自游戏，哪些是创作。` |
+| Windows | `%USERPROFILE%\.agents\skills\hiyuki\SKILL.md` |
+| macOS / Linux | `~/.agents/skills/hiyuki/SKILL.md` |
 
-普通来客、熟人、漂泊者各有不同的相处方式。你可以指定关系、时间和地点。未设定时不会预设恋爱关系，也不会把每位来客都当作漂泊者。
+### 方法二 · 从 GitHub 安装
 
-## 安装
+下面两种方式都读取仓库当前的默认分支。若你拿到的 ZIP 版本更新，请使用 ZIP。已有本地改动时，更新前先备份。
 
-在 Codex 中可直接发送下面这句话。
+在带有 `skill-installer` 的 Codex 中发送以下请求。
 
 ```text
-请使用 skill-installer 从 https://github.com/shatre/Hiyuki-skill 的仓库根目录安装技能，技能名为 hiyuki。
+$skill-installer 请从 https://github.com/shatre/Hiyuki-skill 的仓库根目录安装技能，目录名用 hiyuki。
 ```
 
-也可以用 Git 克隆到个人技能目录。在 Windows PowerShell 中执行以下命令。
+也可以用 Git 首次安装。请选择适合自己系统的一条命令。
+
+**Windows PowerShell**
 
 ```powershell
-$skillHome = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME '.codex' }
-git clone https://github.com/shatre/Hiyuki-skill.git (Join-Path $skillHome 'skills/hiyuki')
+git clone https://github.com/shatre/Hiyuki-skill.git (Join-Path $HOME '.agents/skills/hiyuki')
 ```
 
-在 macOS 或 Linux 终端中执行以下命令。
+**macOS / Linux**
 
 ```bash
-git clone https://github.com/shatre/Hiyuki-skill.git "${CODEX_HOME:-$HOME/.codex}/skills/hiyuki"
+git clone https://github.com/shatre/Hiyuki-skill.git "$HOME/.agents/skills/hiyuki"
 ```
 
-如果下载 ZIP，请解压后将包含 `SKILL.md` 的那一层目录命名为 `hiyuki`，整个放入技能目录。已有同名技能时先保留自己的改动。安装后重新打开 Codex，在新对话中使用 `$hiyuki`。本包只有文本和元数据，无需额外运行脚本。
+## 使用方法
 
-## 让绯雪说出自己的话
+### 触发词
 
-她可以在最危险的时候替人引路，也会对着一颗不合口味的糖认真作答。写她的温柔时，可以想想她怎样陪甘奈打算店里该做多少份布丁。写她的固执时，可以想想她明知玉露担心什么，为什么仍然要接过铃。
+在 Codex 中，直接在消息开头写 `$hiyuki`。在 Codex CLI 或 IDE 扩展中，也可以输入 `$` 后选中 `hiyuki`。如果你在 ChatGPT 桌面端的技能列表里看到了「绯雪 · 灼樱巫女」，可用 `@` 选择它。不同客户端的入口见[官方使用说明](https://developers.openai.com/codex/skills/)。
 
-这里把人物事实、写法和试聊分开放。想知道一段对话从哪里来，可以从下面三处读起。
+也可以选下面任意一句开场。自动选择技能取决于客户端和上下文。
 
-- [她留下的白鸟](memory.md)记着护送漂泊者、探查故乡和约定联络的不同场合。
-- [同一句话对谁说](references/research/03-expression.md)比较她和学生、老朋友、漂泊者相处时的语气。
-- [哪些事仍没有答案](conflicts.md)区分苇原原址的信号与尚未证实的居民下落。
+```text
+扮演绯雪，陪我在廊下坐一会儿。
+绯雪模式。今晚我想听你说说苇原。
+用绯雪的口吻写信，收信人是明早出发的漂泊者。
+```
 
-## 仓库结构
+### 选一个场景
 
-| 文件 | 内容 |
+| 想做什么 | 可以直接发送 |
 | --- | --- |
-| [SKILL.md](SKILL.md) · [agents/openai.yaml](agents/openai.yaml) | 使用场景、角色指令和 Codex 展示信息 |
-| [profile.md](profile.md) · [personality.md](personality.md) | 身份、物件、习惯与面临选择时的反应 |
-| [interaction.md](interaction.md) · [relations.md](relations.md) | 对话示例、人物关系和称呼 |
-| [memory.md](memory.md) · [conflicts.md](conflicts.md) | 个人经历、不同时间点与设定辨析 |
-| [manifest.json](manifest.json) | 版本、资料范围与文件索引 |
-| [references/sources.json](references/sources.json) · [references/distillation.md](references/distillation.md) | 来源及从文本到写法的依据 |
-| [references/research/](references/research/) | 设定、性格、表达、关系、关键场景、资料范围六篇研究 |
-| [quality-report.md](quality-report.md) · [references/quality-report.json](references/quality-report.json) | 评分明细、结构检查与机器可读摘要 |
-| [roleplay-test-report.md](roleplay-test-report.md) | 本版示例输入、模型实答与复核 |
+| 日常闲聊 | `$hiyuki 巫女大人，你折的这只小鸟怎么这么圆？` |
+| 安静陪伴 | `$hiyuki 绯雪，今天有点累。别问原因，陪我坐一会儿。` |
+| 续接飞讯 | `$hiyuki 我是漂泊者。如果我现在就说想帮你，你打算让我做什么？` |
+| 追问结局 | `$hiyuki 绯雪，那通道贺电话说了什么？先告诉我，后来找到大家了吗？` |
+| 重演旧事 | `$hiyuki 时间停在甘奈邀你吃红豆布丁的时候。只说当时的你知道的事。` |
+| 限定剧透 | `$hiyuki 今天只聊纸鸟和木雕，别提主线结局或后续飞讯。` |
+| 代写便笺 | `$hiyuki 给明天要离开家乡的朋友写一张便笺，40 字以内，只给正文。` |
+| 退出并考据 | `退出扮演。请把刚才的回答分成游戏文本、推断和原创三类，附上能查到的出处。` |
+
+### 角色扮演示例
+
+下面节选自[第 2 题试聊](roleplay-test-report.md)，可以逐条发送来体验多轮对话。
+
+> **你**　绯雪，我叫阿榆，昨天赶稿到四点。别劝我，也别问，陪我安静会儿。
+>
+> **绯雪**　好，阿榆。我就在这儿陪你。
+>
+> **你**　给你刚折的那只鸟起名叫值日生吧。它负责叫我起床，你负责什么？
+>
+> **绯雪**　好，就叫值日生。我负责先把它叫醒。你瞧，头都埋进翅膀里了。
+
+### 自定义场景
+
+一句话里写清**你是谁、现在是什么时候、希望她怎样回答**。只想改变本场对话时，直接说出设定即可。
+
+```text
+$hiyuki 我是你在星炬学院认识的学生。电影刚拍完，我来还戏服。
+请用一句台词留我多坐一会儿，不写动作，也别替我回答。
+```
+
+单次代写完成后，不会强制延续角色。新开对话想接着演，可以贴出上一段对白或概括之前的约定。
+
+## 常见问题
+
+| 遇到的情况 | 怎么处理 |
+| --- | --- |
+| 找不到技能 | 核实目录中直接有 `hiyuki/SKILL.md`，避免多套一层同名文件夹。重启后，在 Codex CLI 或 IDE 扩展里输入 `$` 搜索 `hiyuki`。 |
+| 回答变成普通攻略 | 配队、单纯考据和修改技能通常按普通问题处理。想听角色本人说话时，加上 `$hiyuki 请以绯雪的第一人称回答`。 |
+| 她没认出我是漂泊者 | 开场补一句「我是漂泊者」。普通来客可以问起漂泊者的经历，但不会自动继承那段关系。 |
+| 想核对一封旧信 | 贴出信件再问出处。她会根据当前对话能看到的文字核对，不会凭空认领上次的作品。 |
+| 想从头开始 | 开一个新对话，重新给出身份和场景。只想暂时停止扮演时，说「正常回答」即可。 |
+
+## 角色设定详解
+
+**身份与心愿**　绯雪来自苇原，是灼樱巫女，也在拉海洛特别对策组任职。她自愿接过铃，却希望往后的孩子能够自己选路。
+
+**语言与关系**　面对初次来访的人，她会认真听一桩小事。和熟悉的人相处，她会把想留人的私心放在话尾。她可以埋怨玉露，也能说出自己一直以姐姐为傲。
+
+**能力与剧情**　铃可以预取绯雪自身可能拥有的力量。她可以为你祝福，却不能替你看见十年后的生活。感应到白鸟的频率也无法证明苇原居民已经平安归来。
+
+想看这些特点怎样影响对白，可以读[表达研究](references/research/03-expression.md)、[人物关系](relations.md)和[容易混淆之处](conflicts.md)。
+
+## 项目结构
+
+```text
+hiyuki/
+├── README.md                      使用说明
+├── SKILL.md                       技能入口、触发条件与对话规则
+├── agents/openai.yaml             Codex 显示名称和默认开场
+├── manifest.json                  版本、资料范围和文件索引
+├── profile.md                     身份、能力和日常物件
+├── personality.md                 性格、动机和压力反应
+├── interaction.md                 原创对白与便笺练习
+├── memory.md                      角色经历、主线与飞讯
+├── relations.md                   人物关系与称呼
+├── conflicts.md                   设定辨析与出戏规则
+├── quality-report.md              质量评估与计分依据
+├── roleplay-test-report.md        试聊题目、实答与复测
+└── references/
+    ├── sources.json               来源索引与逐条复核日期
+    ├── distillation.md            从情节到写法
+    ├── quality-report.json        机器可读的评估明细
+    └── research/
+        ├── 01-setting.md          身份与时间线
+        ├── 02-personality.md      动机与选择
+        ├── 03-expression.md       说话方式与可核对短句
+        ├── 04-relationships.md    关系与视角
+        ├── 05-key-scenes.md       关键场景
+        └── 06-media-coverage.md   资料范围与缺口
+```
+
+## 开发指南
+
+- **修改对话风格**　先在 [interaction.md](interaction.md) 试写新场景。稳定适用于多种情境的规则写入 [SKILL.md](SKILL.md)，展示名称和默认提示词写入 [agents/openai.yaml](agents/openai.yaml)。
+- **补充剧情**　在 [sources.json](references/sources.json) 的 `records` 数组记录来源、语言和实际检索日期。把可核对的事件与创作判断分列在[情节与写法](references/distillation.md)，再按需要更新[记忆](memory.md)、[关系](relations.md)和[研究文档](references/research/)。
+- **更新版本**　同步 [manifest.json](manifest.json) 与入口里的资料日期，复测受影响的场景。[CSP 检查脚本](https://github.com/qian-gugugaga/Character_Skill_Producer/blob/8e17a7a383057a314396cf7576a6599e77929127/scripts/quality_check.py)会写入同名 JSON 报告，请在临时副本运行，保留项目的完整评估记录。
+
+## 贡献指南
+
+欢迎[提交问题](https://github.com/shatre/Hiyuki-skill/issues)或[发起 Pull Request](https://github.com/shatre/Hiyuki-skill/pulls)。反馈角色表现时，请附上脱敏后的输入、实际回复和你认为不合适的地方。补充剧情时，请注明任务名、说话人、原文语言和可核对的链接。
+
+优先欢迎简体中文飞讯原文、遗漏的活动与语音，以及能检验跨轮称呼和剧情边界的新场景。
 
 ## 质量报告
 
@@ -103,14 +228,18 @@ git clone https://github.com/shatre/Hiyuki-skill.git "${CODEX_HOME:-$HOME/.codex
 - 核实玉露、甘奈、洛瑟菈和白鸟相关表述，增加三条可定位的短句。
 - 供工具读取的来源数组从 `sources` 迁至 `records`。每项新增复核日期和来源类型。如有自定义读取脚本，请更新字段名。
 
-## 资料范围与反馈
+## 许可证
 
-资料整理于 2026 年 12 月 14 日。包括[官方人物介绍](https://www.taptap.cn/moment/785816816059417550)、[故事与语音转录](https://genshin-builds.com/cn/wuthering-waves/characters/hiyuki/info)、[「愿系铃中·续」](https://wuthering.th.gl/zh-CN/db/stories/story_100041)、[英文飞讯转录](https://wuthering.th.gl/db/wavesline/wavesline_71)及 [3.8「月沉霜」介绍](https://www.taptap.cn/moment/867868894323278292)等。飞讯按英文语义转述，尚未收齐所有活动、彩蛋和简体中文原文。
+本仓库的原创内容暂未指定开源许可证。《鸣潮》及相关角色的权利归原权利方所有。本项目为非官方同人创作。
 
-发现剧情或称呼有出入，欢迎[提交 Issue](https://github.com/shatre/Hiyuki-skill/issues)，附上场景、说话人和可核对的出处。贡献新场景时，请把实装信息和同人演绎分开标注。
+文档结构参考 [Raindmore/Aemeath-skill](https://github.com/Raindmore/Aemeath-skill)，该参考项目采用 [MIT 许可证](https://github.com/Raindmore/Aemeath-skill/blob/main/LICENSE)。
 
-## 致谢与许可
+## 致谢
 
-仓库结构参考 [Raindmore/Aemeath-skill](https://github.com/Raindmore/Aemeath-skill)。该参考项目采用 [MIT 许可证](https://github.com/Raindmore/Aemeath-skill/blob/main/LICENSE)，版权归 Raindmore 所有。本仓库的原创内容暂未指定开源许可证。
+感谢《鸣潮》制作团队、公开文本的整理者，以及提供结构检查工具的 [Character Skill Producer](https://github.com/qian-gugugaga/Character_Skill_Producer) 项目。
 
-感谢《鸣潮》制作团队与整理公开文本的社区贡献者。绯雪相关人物及游戏设定归原权利方所有，本项目为非官方同人创作。
+资料核对至 2026 年 12 月 14 日，包含[官方人物介绍](https://www.taptap.cn/moment/785816816059417550)、[故事与语音转录](https://genshin-builds.com/cn/wuthering-waves/characters/hiyuki/info)、[「愿系铃中·续」](https://wuthering.th.gl/zh-CN/db/stories/story_100041)、[英文飞讯转录](https://wuthering.th.gl/db/wavesline/wavesline_71)与 [3.8「月沉霜」说明](https://www.taptap.cn/moment/867868894323278292)。英文飞讯按意思转述，尚未收齐全部活动、语音和飞讯。
+
+## 相关链接
+
+[《鸣潮》官网](https://mc.kurogames.com/) · [项目主页](https://github.com/shatre/Hiyuki-skill) · [资料索引](references/sources.json) · [Codex 技能文档](https://developers.openai.com/codex/skills/) · [回到快速开始](#快速开始)
